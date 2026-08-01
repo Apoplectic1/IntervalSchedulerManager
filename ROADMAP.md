@@ -60,10 +60,10 @@ GetReconciliation`; `Reconciler.MergeFamilies / Reconcile` (+ `ReconcileStatus`,
 `TargetReconciliation`, `FilterReconciliation`); `ReconciliationProjection.Project`;
 `ImageLibraryScanner.ScanAsync`; `ResolveOptions` (0.5° default match tolerance, only relevant if a
 TS source is passed). Exact pre-removal CLI source (console renderer etc.) is in TSM's git history on
-`dev` at `a9f6453~1` (repo then named TargetCatalogManager):
-`TargetCatalogManager/Cli/{BuildCommand,ConsoleRenderer,WriteBackCommand,CliOptions}.cs`,
-`TargetCatalogManager/Shared/{DevDefaults,TsDatabaseResolver}.cs`. Path defaults live on in TSM's
-`App\Shared\DevDefaults.cs`.
+`dev` at `a9f6453~1` — `git show a9f6453~1 --stat` lists the CLI files
+(`Cli/{BuildCommand,ConsoleRenderer,WriteBackCommand,CliOptions}.cs`,
+`Shared/{DevDefaults,TsDatabaseResolver}.cs`, under the repo's pre-rename root directory).
+Path defaults live on in TSM's `App\Shared\DevDefaults.cs`.
 
 ## Build order / cautions
 
