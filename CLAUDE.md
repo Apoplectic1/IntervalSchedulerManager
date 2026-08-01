@@ -26,7 +26,7 @@ Planned dependencies: AL (`..\Library`) — `.Core`, `.Catalog`, `.Diagnostics`,
 
 - Parent map `..\CLAUDE.md` (auto-loads) + portfolio status `..\ROADMAP.md`.
 - IS repo (`..\IntervalScheduler\`): `SCHEDULER_DESIGN.md` (the scheduling design dossier) and
-  `docs/design/is-scheduler-db-schema.md` (R1–R12 schema rules). The scheduler's shape drives ISM's.
+  `docs/design/is-scheduler-db-schema.md` (R1–R13 schema rules). The scheduler's shape drives ISM's.
 - TSM (`..\TargetSchedulerManager\`): the working model ISM mirrors — sync architecture, journaled
   edits, push-as-replay.
 
