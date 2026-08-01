@@ -2,9 +2,9 @@
 
 > **Status (2026-08-01): planned, not built.** Repo scaffolded when the portfolio glossary changed:
 > **IS** = IntervalScheduler, the user's NINA scheduler plugin (`..\IntervalScheduler\`, runs on
-> BIRDWATCHER, the user's replacement for TS); **ISM** = this app, **"TSM but for IS"**. ISM absorbs
-> two prior charters: the old dossier's "IS desktop app" role (plan authoring / precompute / review)
-> and the deleted **LCM** (LibraryCatalogManager, removed 2026-08-01) — the authored intent store.
+> BIRDWATCHER, the user's replacement for TS); **ISM** = this app, **"TSM but for IS"**. ISM's charter
+> spans the old dossier's desktop-app role (plan authoring / precompute / review) and the
+> **authored intent store**.
 
 ## Charter
 
@@ -21,9 +21,9 @@ reads a deployed copy) — IS-repo docs carry `[STATUS]` notes where the dossier
 **Editing/planning surface** (absorbed "IS desktop app" role): projects / targets / exposure plans /
 templates editing, 5-minute precompute, plan review, "Replan".
 
-## Authored intent store (absorbed from LCM, 2026-08-01)
+## Authored intent store
 
-Direction set 2026-07-08 (then assigned to LCM; now ISM's): the intent store — working name
+Direction set 2026-07-08 (ISM's since 2026-08-01): the intent store — working name
 **`Catalog.db`** — is the **permanent, user-owned home of intent** (targets, coords authored from
 disk centroids at promotion, plans, `desired`, membership), from which the disposable TS db is
 *projected/regenerated* while TS remains the nightly driver, and which IS later reads natively.
@@ -44,7 +44,7 @@ disk centroids at promotion, plans, `desired`, membership), from which the dispo
 - **Count write-back stays in TSM's world** while TS is the nightly driver (shipped in TSM 2026-07-06
   as the automatic post-load step under the sync model).
 
-## Actuals cache / catalog build (LCM's original role — optional residue)
+## Actuals cache / catalog build (optional residue)
 
 If the plan-only shape wins, a disk-ACTUAL catalog survives only as an **optional actuals cache**.
 The entire build already exists as one AL call — no rewrite needed if it's ever wanted:

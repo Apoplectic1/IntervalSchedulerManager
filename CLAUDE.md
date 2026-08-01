@@ -16,8 +16,8 @@ Planned scope (both roles absorbed 2026-08-01 — see [`ROADMAP.md`](ROADMAP.md)
 
 - **Plan authoring & review** (the role older design docs called the "IS desktop app"): editing
   projects / targets / exposure plans / templates, precompute, plan review, "Replan".
-- **The authored intent store** (the charter of the deleted LibraryCatalogManager / LCM): the
-  permanent, user-owned home of imaging intent, working name `Catalog.db`.
+- **The authored intent store**: the permanent, user-owned home of imaging intent, working name
+  `Catalog.db`.
 
 Planned dependencies: AL (`..\Library`) — `.Core`, `.Catalog`, `.Diagnostics`, consumed via local
 `ProjectReference` the same way TSM does. UI stack TBD (TSM precedent: WinUI 3).
