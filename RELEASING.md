@@ -1,4 +1,4 @@
-# RELEASING.md — publishing ISM to GitHub (staged; no mirror yet)
+# RELEASING.md — publishing ISM to GitHub
 
 > **Charter:** the rules for pushes to the future public GitHub mirror. **The local repo is
 > ground truth; GitHub is the public face** — a distribution channel, never the canonical
@@ -7,8 +7,8 @@
 
 ## The mirror
 
-None yet. When created it will be `origin` = a public repo under `Apoplectic1` (name at
-creation time). No other remotes.
+`origin` = https://github.com/Apoplectic1/IntervalSchedulerManager (public; created
+2026-08-02, pre-code — docs only until the app lands). No other remotes.
 
 ## Branch policy (portfolio-shared)
 
@@ -40,9 +40,8 @@ window title = app name + version, startup self-update. `scripts\release.ps1` is
 scaffold until then: real pre-flight, then abort before packaging. Flesh it out from TSM's
 `scripts\release.ps1` (project path, exe name, packTitle, repoUrl) when the app lands.
 
-## Content rules (to finalize at first publish)
+## Content rules
 
-- License: expected MIT © Dan Stark (portfolio convention for AL-consuming projects);
-  finalize at mirror creation.
+- **MIT-licensed** (`LICENSE`, © Dan Stark — portfolio convention for AL-consuming projects).
 - Never in the repo, so never published: tokens/credentials. History publishes whole — no
   post-hoc scrub step.
