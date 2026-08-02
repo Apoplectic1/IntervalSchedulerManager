@@ -2,7 +2,9 @@
 
 > **Status: pre-code stub** — no solution, no source. Scaffolded 2026-08-01 when the portfolio
 > glossary changed (IS / ISM). Run `docs-architecture-setup` to bootstrap the full router +
-> reference-doc convention when real code lands.
+> reference-doc convention when real code lands. Release rules are already staged
+> (2026-08-02): `RELEASING.md` (portfolio branch policy, AL-coordination gate, TSM-model
+> Velopack distribution planned) + a `scripts\release.ps1` scaffold.
 
 ## What this repo is (planned)
 
